@@ -3,19 +3,19 @@
     "timecigar-4286": {
       "status": "out_of_stock",
       "last_checked_status": "unknown",
-      "checked_at": "2026-12-24T18:27:44+00:00",
+      "checked_at": "2026-12-24T18:29:37+00:00",
       "detail": "商品身份校验失败: 缺少 Minutos Tubo"
     },
     "timecigar-7400": {
       "status": "out_of_stock",
       "last_checked_status": "unknown",
-      "checked_at": "2026-12-24T18:27:55+00:00",
+      "checked_at": "2026-12-24T18:29:53+00:00",
       "detail": "商品身份校验失败: 缺少 Minutos"
     },
     "timecigar-4896": {
       "status": "out_of_stock",
       "last_checked_status": "unknown",
-      "checked_at": "2026-12-24T18:28:08+00:00",
+      "checked_at": "2026-12-24T18:30:11+00:00",
       "detail": "商品身份校验失败: 缺少 Minutos Tubo"
     }
   },
