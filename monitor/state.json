@@ -3,20 +3,20 @@
     "timecigar-4286": {
       "status": "out_of_stock",
       "last_checked_status": "unknown",
-      "checked_at": "2026-12-25T01:50:31+00:00",
-      "detail": "商品身份校验失败: 缺少 Minutos Tubo"
+      "checked_at": "2026-12-25T01:54:20+00:00",
+      "detail": "请求失败: The read operation timed out"
     },
     "timecigar-7400": {
       "status": "out_of_stock",
       "last_checked_status": "unknown",
-      "checked_at": "2026-12-25T01:51:03+00:00",
-      "detail": "商品身份校验失败: 缺少 Minutos"
+      "checked_at": "2026-12-25T01:54:50+00:00",
+      "detail": "请求失败: The read operation timed out"
     },
     "timecigar-4896": {
       "status": "out_of_stock",
       "last_checked_status": "unknown",
-      "checked_at": "2026-12-25T01:51:42+00:00",
-      "detail": "商品身份校验失败: 缺少 Minutos Tubo"
+      "checked_at": "2026-12-25T01:55:20+00:00",
+      "detail": "请求失败: The read operation timed out"
     }
   },
   "welcome_sent": {
